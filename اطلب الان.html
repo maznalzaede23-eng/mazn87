@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اطلب الآن - طعام الكلاب</title>
+
+    <link rel="stylesheet" href="./CSS/اطلب الان.css">
+
+</head>
+<body>
+    <div class="order-form">
+        <h1>🛒 اطلب الآن</h1>
+        <form>
+            <label for="product">اختر المنتج:</label>
+            <select id="product" required>
+                <option value="">-- اختر المنتج --</option>
+                <option>الطعام الجاف</option>
+                <option>الطعام الرطب</option>
+                <option>الوجبات الخفيفة</option>
+                <option>المكملات الغذائية</option>
+            </select>
+
+            <label for="name">اسمك:</label>
+            <input type="text" id="name" placeholder="الاسم الكامل" required>
+
+            <label for="quantity">الكمية:</label>
+            <input type="number" id="quantity" placeholder="عدد الوحدات" min="1" required>
+
+            <label for="payment">طريقة الدفع:</label>
+            <select id="payment" required>
+                <option value="">-- اختر طريقة الدفع --</option>
+                <option>نقداً عند الاستلام</option>
+                <option>بطاقة ائتمان</option>
+                <option>تحويل بنكي</option>
+            </select>
+
+            <button type="submit">إرسال الطلب</button>
+        </form>
+    </div>
+</body>
+</html>

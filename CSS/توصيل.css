@@ -1,0 +1,151 @@
+*{
+box-sizing:border-box;
+margin:0;
+padding:0;
+}
+
+body{
+font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;
+background:linear-gradient(to bottom,#e0f7fa,#ffffff);
+direction:rtl;
+line-height:1.6;
+color:#333;
+}
+
+/* Header */
+
+header{
+background:#00695c;
+color:#fff;
+text-align:center;
+padding:40px 20px;
+font-size:28px;
+letter-spacing:1px;
+box-shadow:0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Navbar */
+
+nav{
+display:flex;
+justify-content:center;
+background:#004d40;
+padding:12px 0;
+gap:25px;
+}
+
+nav a{
+color:#fff;
+text-decoration:none;
+font-weight:bold;
+padding:8px 15px;
+border-radius:8px;
+transition:0.3s;
+}
+
+nav a:hover{
+background:#00796b;
+transform:scale(1.1);
+}
+
+/* Main */
+
+main{
+display:flex;
+justify-content:center;
+padding:50px 20px;
+}
+
+.delivery-card{
+background:#fff;
+max-width:1000px;
+width:100%;
+border-radius:20px;
+box-shadow:0 20px 40px rgba(0,0,0,0.1);
+padding:50px 30px;
+text-align:center;
+transition:0.3s;
+}
+
+.delivery-card:hover{
+transform:translateY(-10px);
+box-shadow:0 25px 50px rgba(0,0,0,0.15);
+}
+
+.delivery-card h2{
+color:#00796b;
+font-size:36px;
+margin-bottom:25px;
+}
+
+/* Image */
+
+.luxury-car-image{
+margin:25px 0;
+}
+
+.luxury-car-image img{
+width:100%;
+max-width:600px;
+border-radius:15px;
+box-shadow:0 10px 30px rgba(0,0,0,0.15);
+}
+
+/* Service images */
+
+.images-container{
+display:flex;
+flex-wrap:wrap;
+gap:25px;
+justify-content:center;
+}
+
+.images-container img{
+width:300px;
+border-radius:15px;
+box-shadow:0 8px 20px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.images-container img:hover{
+transform:scale(1.07);
+box-shadow:0 15px 35px rgba(0,0,0,0.2);
+}
+
+/* Footer */
+
+footer{
+background:#00695c;
+color:#fff;
+text-align:center;
+padding:25px;
+margin-top:50px;
+font-size:16px;
+}
+
+/* Responsive */
+
+@media(max-width:1024px){
+
+.delivery-card{
+padding:40px 25px;
+}
+
+.delivery-card h2{
+font-size:30px;
+}
+
+}
+
+@media(max-width:768px){
+
+.images-container img{
+width:90%;
+}
+
+nav{
+flex-direction:column;
+gap:15px;
+}
+
+}
